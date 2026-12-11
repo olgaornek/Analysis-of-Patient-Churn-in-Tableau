@@ -1,2 +1,4 @@
 # Analysis-of-Patient-Churn-in-Tableau
 This Tableau story analyzes patient churn rates, churn forecasts, and financial losses across demographics, geographic locations, portal usage, financial burden, billing issues, and insurance types.
+
+Built in Tableau using a Kaggle dataset, this interactive story looks at why patients stop returning, predicts short-term patient loss, and estimates the financial impact across patient groups, locations, portal use, and billing issues. Overall, 68.35% of patients stopped returning, and the charts show where the biggest risks and money losses happen versus where patterns are still unclear. A key finding is that more than 8 out of 10 patients who left never used the online patient portal, meaning helping patients sign up for the portal during clinic visits is a simple way to help keep more patients.
